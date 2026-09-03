@@ -37,54 +37,190 @@
     "enabled": false,
     "url": "socks5://user:password@host:port"
   },
+  "ProxyPool": {
+    "enabled": true,
+    "file": "proxies.txt"
+  },
   "Accounts": [
     {
-      "alias": "zanxx32",
+      "alias": "zanx(First)",
       "token": "394368525|clKAy8oE4BegnF4sY3bXne2gBpoUgnQJF62Sr2PL",
       "proxy": null,
       "streamers": [
-        "maplesyrupy",
-        "toebuu",
-        "waffletrades"
+        "Glinted",
+        "waffletrades",
+        "aidenbogoo",
+		"ppyth0n"
       ],
       "max_concurrent": 3
     },
     {
-      "alias": "zanxxx32",
+      "alias": "zanx(second)",
       "token": "396743061|uRfycdtHuG820Eh6YndVzwNjYMz3yHefQoBe9Sr9",
+      "proxy":  null,
+      "streamers": [
+        "waffletrades",
+        "maplesyrupy",
+        "Glinted"
+      ],
+      "max_concurrent": 3
+    },
+    {
+      "alias": "beelzebul(second)",
+      "token": "394369253|UWm1yFfkGTRJTAigL8GzBk2v3krGIshNPIMjSFf5",
       "proxy": null,
       "streamers": [
-        "maplesyrupy",
         "toebuu",
-        "waffletrades"
+        "waffletrades",
+        "taqulius",
+        "Glinted"
+      ],
+      "max_concurrent": 4
+    },
+    {
+      "alias": "solven(second)",
+      "token": "403537480|SEf7QhXUxFnFzTOicnHrg391p2X0UTiZ3Z3xmECK",
+      "proxy": null,
+      "streamers": [
+        "waffletrades",
+        "toebuu",
+        "Glinted"
       ],
       "max_concurrent": 3
     },
     {
-      "alias": "beelzebulI",
-      "token": "394369253|UWm1yFfkGTRJTAigL8GzBk2v3krGIshNPIMjSFf5",
-      "proxy": "socks5://5.255.117.127:1080",
+      "alias": "jamesvc(first)",
+      "token": "409281234|OWBv5RRFqBjDa5TsDgqdUemDH3W1x1Mrvg1E6r6m",
+      "proxy": null,
       "streamers": [
-        "toebuu",
         "waffletrades",
-        ""
+        "toebuu",
+        "taqulius"
       ],
-      "max_concurrent": 2
+      "max_concurrent": 3
     },
     {
-      "alias": "beelzebulll2",
-      "token": "389569071|Q42ybkFG0SZyCtjNtQi2nLe9vVdvmNomdHGoAfg3",
-      "proxy": "socks5://5.255.113.177:1080",
+      "alias": "davenbuster(First)",
+      "token": "403538491|PSJVNZ8iCJNTQqLpGN7yOcMkDy7QaoJUCYliThUt",
+      "proxy": null,
       "streamers": [
-        "toebuu",
         "waffletrades",
-        ""
+        "toebuu",
+        "maplesyrupy",
+        "Glinted"
       ],
-      "max_concurrent": 2
-    }
+      "max_concurrent": 4
+    },
+    {
+      "alias": "jamesvc(second)",
+      "token": "409283385|3tnqdzQ3U4hNoEXrmmVFqgW9wX5QrNqxfCTbSeYU",
+      "proxy": null,
+      "streamers": [
+        "waffletrades",
+        "Glinted",
+        "BobbVX",
+		"aidenbogoo"
+      ],
+      "max_concurrent": 3
+    },
+    {
+      "alias": "davenbuster(second)",
+      "token": "403539096|uLbRWsAE3nKzlpGRWTCU71MfryoFEFjOPVRKdMtU",
+      "proxy": null,
+      "streamers": [
+        "waffletrades",
+        "toebuu",
+        "taqulius"
+      ],
+      "max_concurrent": 3
+    },
+    {
+      "alias": "beelzebul(main)",
+      "token": "411974707|EF5wZhmzNgvgN8N601gB6ptsBBEPFN3p9Hu5k7Q5",
+      "proxy": null,
+      "streamers": [
+        "aidenbogoo",
+        "waffletrades",
+        "BobbVX"
+      ],
+      "max_concurrent": 3
+    },
+    {
+      "alias": "solven(first)",
+      "token": "396744096|Ap9ByrWmm4Wr6aybvGs14QcMSNVWJXMTeTOWACHq",
+      "proxy": null,
+      "streamers": [
+        "waffletrades",
+        "toebuu",
+        "Glinted"
+      ],
+      "max_concurrent": 3
+    },
+	{
+      "alias": "beelzebul(third)",
+      "token": "413648380|hK7vsoRJ00XnrXbopmS2fWq9kHfer67UoB0oiIgB",
+      "proxy": null,
+      "streamers": [
+        "waffletrades",
+        "toebuu",
+		"aidenbogoo",
+	    "leon10lu"
+      ],
+      "max_concurrent": 3
+	  },
+	  {
+      "alias": "solven(third)",
+      "token": "413650092|OK77BD6172XyS4LaBAOmxxPRLoEoZRE2lzx1yGzU",
+      "proxy": null,
+      "streamers": [
+        "waffletrades",
+		"aidenbogoo",
+        "BobbVX",
+	    "leon10lu"
+      ],
+      "max_concurrent": 3
+	  },
+	  {
+      "alias": "davenbuster(third)",
+      "token": "413652390|eZ1t1FJ9BzRqNTJSWI8F4R8qg5fTgv2aGU9bP13J",
+      "proxy": null,
+      "streamers": [
+        "waffletrades",
+		"aidenbogoo",
+        "BobbVX",
+		"leon10lu"
+      ],
+      "max_concurrent": 3
+	  },
+	  {
+      "alias": "zanx(third)",
+      "token": "413653748|qxOAvUeqbuZn0EVP7iNSFU9n5q7T7jfNjonXomh3",
+      "proxy": null,
+      "streamers": [
+        "waffletrades",
+        "toebuu",
+		"aidenbogoo",
+		"leon10lu"
+      ],
+      "max_concurrent": 3
+	  },
+	  {
+      "alias": "jamesvc(third)",
+      "token": "413654819|qNshCQ4vwMJMfqEzzUKnGKlfG8uQXj6cJjEWfnIW",
+      "proxy": null,
+      "streamers": [
+        "waffletrades",
+        "leon10lu",
+        "maplesyrupy",
+		"ppyth0n"
+      ],
+      "max_concurrent": 3
+	  }
   ],
   "Check_interval": 120,
   "Reconnect_cooldown": 600,
-  "Connection_stagger_min": 3,
-  "Connection_stagger_max": 8
+  "Connection_stagger_min": 1,
+  "Connection_stagger_max": 3
 }
+
+
