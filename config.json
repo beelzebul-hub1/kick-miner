@@ -66,6 +66,18 @@
       "max_concurrent": 3
     },
     {
+      "alias": "beelzebul(fourth)",
+      "token": "kat_JG-XQpGSPUgZMVx91omRepsDfJ6FykD16nTGyWC_MOY",
+      "proxy": null,
+      "streamers": [
+        "toebuu",
+        "waffletrades",
+        "taqulius",
+        "Glinted"
+      ],
+      "max_concurrent": 4
+    },
+    {
       "alias": "beelzebul(second)",
       "token": "kat__zkOIrcgeZRvWPFp0AMdjcfyflCpLx7QPxR_0v9GfzI",
       "proxy": null,
