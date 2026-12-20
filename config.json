@@ -90,6 +90,17 @@
       "max_concurrent": 4
     },
     {
+      "alias": "beelzebul 5th)",
+      "token": "kat_Q85_IqjXP8BqU-xMCmWMr3wrIK0PFabDR5SwzLstpLE",
+      "proxy": null,
+      "streamers": [
+        "waffletrades",
+        "toebuu",
+        "Glinted"
+      ],
+      "max_concurrent": 3
+    },
+    {
       "alias": "solven(second)",
       "token": "kat_tfRgVnsBQOkkWxaYtD_Fc_AJo6RFu3z8zEtlFa5P_SA",
       "proxy": null,
