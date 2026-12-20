@@ -49,8 +49,8 @@
       "streamers": [
         "Glinted",
         "waffletrades",
-        "aidenbogoo",
-		"ppyth0n"
+        "toebuu",
+		"maplesyrupy"
       ],
       "max_concurrent": 3
     },
@@ -61,7 +61,8 @@
       "streamers": [
         "waffletrades",
         "maplesyrupy",
-        "Glinted"
+        "Glinted",
+		"toebuu"
       ],
       "max_concurrent": 3
     },
@@ -107,7 +108,8 @@
       "streamers": [
         "waffletrades",
         "toebuu",
-        "Glinted"
+        "Glinted",
+		"maplesyrupy"
       ],
       "max_concurrent": 3
     },
@@ -142,7 +144,8 @@
         "waffletrades",
         "Glinted",
         "BobbVX",
-		"aidenbogoo"
+		"aidenbogoo",
+		"maplesyrupy"
       ],
       "max_concurrent": 3
     },
@@ -164,18 +167,20 @@
       "streamers": [
         "aidenbogoo",
         "waffletrades",
-        "BobbVX"
+        "BobbVX",
+	    "toebuu"
       ],
       "max_concurrent": 3
     },
     {
       "alias": "solven(first)",
-      "token": "396744096|Ap9ByrWmm4Wr6aybvGs14QcMSNVWJXMTeTOWACHq",
+      "token": "Bearer kat_A3edLswdEU97OgVi2SvjfDr5MTlp6n3mxa9J0pfagNQ",
       "proxy": null,
       "streamers": [
         "waffletrades",
         "toebuu",
-        "Glinted"
+        "Glinted",
+	    "maplesyrupy"
       ],
       "max_concurrent": 3
     },
