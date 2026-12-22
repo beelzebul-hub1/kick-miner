@@ -73,7 +73,7 @@
       "streamers": [
         "toebuu",
         "waffletrades",
-        "taqulius",
+        "top1slapper",
         "Glinted"
       ],
       "max_concurrent": 4
@@ -85,7 +85,7 @@
       "streamers": [
         "toebuu",
         "waffletrades",
-        "taqulius",
+        "top1slapper",
         "Glinted"
       ],
       "max_concurrent": 4
@@ -180,7 +180,7 @@
         "waffletrades",
         "Glinted",
         "BobbVX",
-		"aidenbogoo",
+		"top1slapper",
 		"maplesyrupy"
       ],
       "max_concurrent": 3
@@ -201,7 +201,7 @@
       "token": "kat_DFYbLSz7C0lQ7yR842FFcqWLsgDpVVuL0aWSNVaI6rc",
       "proxy": null,
       "streamers": [
-        "aidenbogoo",
+        "top1slapper",
         "waffletrades",
         "BobbVX",
 	    "toebuu"
@@ -227,7 +227,7 @@
       "streamers": [
         "waffletrades",
         "toebuu",
-		"aidenbogoo",
+		"top1slapper",
 	    "leon10lu"
       ],
       "max_concurrent": 3
@@ -238,7 +238,7 @@
       "proxy": null,
       "streamers": [
         "waffletrades",
-		"aidenbogoo",
+		"top1slapper",
         "BobbVX",
 	    "leon10lu"
       ],
@@ -250,7 +250,7 @@
       "proxy": null,
       "streamers": [
         "waffletrades",
-		"aidenbogoo",
+		"top1slapper",
         "BobbVX",
 		"leon10lu"
       ],
@@ -263,7 +263,7 @@
       "streamers": [
         "waffletrades",
         "toebuu",
-		"aidenbogoo",
+		"top1slapper",
 		"leon10lu"
       ],
       "max_concurrent": 3
@@ -274,7 +274,7 @@
       "proxy": null,
       "streamers": [
         "waffletrades",
-        "leon10lu",
+        "top1slapper",
         "maplesyrupy",
 		"ppyth0n"
       ],
