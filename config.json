@@ -102,6 +102,18 @@
       ],
       "max_concurrent": 4
     },
+	{
+      "alias": "beelzebul(sixth)",
+      "token": "kat_TGZdXMH9KQtPH7AdjyivdfciwU7dXF_zRAsxZTsZU0A",
+      "proxy": null,
+      "streamers": [
+        "toebuu",
+        "waffletrades",
+        "shayph",
+        "Glinted"
+      ],
+      "max_concurrent": 4
+    },
     {
       "alias": "beelzebul 5th)",
       "token": "kat_YB81oLFzwUKCZIb5gmvNYKhNT8pVsPMJN_kjFwWQQWA",
